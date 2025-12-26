@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore | Sua Loja de Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Tech<span>Store</span></div>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Buscar produtos...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-icons">
+                <div class="cart-icon" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cartCount">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="filters">
+            <h3>Filtros</h3>
+            <div class="filter-group">
+                <label>Categoria</label>
+                <select id="categoryFilter">
+                    <option value="all">Todas</option>
+                    <option value="perifericos">Periféricos</option>
+                    <option value="hardware">Hardware</option>
+                    <option value="audio">Áudio</option>
+                </select>
+            </div>
+        </aside>
+
+        <section class="products-container">
+            <h2 class="section-title">Produtos em Destaque</h2>
+            <div class="products-grid" id="productsGrid">
+                </div>
+        </section>
+    </main>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <span class="close-modal">&times;</span>
+            <h2>Seu Carrinho</h2>
+            <div id="cartItems">
+                </div>
+            <div class="cart-footer">
+                <div class="total-container">
+                    <span>Total:</span>
+                    <span id="cartTotal">R$ 0,00</span>
+                </div>
+                <button class="checkout-btn">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
